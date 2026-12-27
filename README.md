@@ -13,6 +13,7 @@ Video versions live on the [AI Money Lab](https://www.youtube.com/@aimoneylab1-k
 | 2026-10-11 | [I Tested AI on the 5 Jobs Americans Fear Losing Most — Honest Verdict](reviews/2026-10-11-ai-vs-5-jobs.md) |
 
 | 2026-12-26 | [Muse Can Now Connect to Other Muses — We Delegated Real Production Work Overnight](reviews/2026-12-26-muse-peer-connection.md) |
+| 2026-12-27 | [EP130 - BREAKING: YouTube Partner Program 2027 Overhaul! YouTube's Unpaid Sweatshop?](reviews/2026-12-27-youtube-partner-program-2027.md) |
 
 ## Format
 
